@@ -1,12 +1,47 @@
 ---
 title: ダブルツリーbyヒルトン東京有明 ゲストルーム上層階
 rating: 5
-stayed_at: 2025-07-10
+stayed_at: 2026-11-26
 cover: /images/2025/07/Gvf4r7aakAEk1t5.jpeg
 og_cover: /images/2025/07/Gvf8xizaMAAya7X.jpeg
 ---
 
 ## パソコン作業の快適さ
+
+## 1606号室
+
+2026/11/26-30
+
+- [ゲストルーム](../guest-room.md)からのアップグレード
+- 家で使っていてもガタガタしないパームレストがガタついたので、机の盤面にゆがみがあった可能性がある
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9281.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9282.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9283.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9284.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9285.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9286.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9287.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9288.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9289.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9290.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9291.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9295.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9336.jpg)
+
+![](/images/2026/11/doubletree-ariake-1606-IMG_9352.jpg)
 
 ## 部屋番号失念
 
